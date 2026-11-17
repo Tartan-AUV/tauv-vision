@@ -36,12 +36,8 @@ oak:
       i_threshold_filter_max_range: 6000
       i_update_ros_base_time_on_ros_msg: true
     left:
-      i_publish_topic: true
-      i_fps: 10.0
-      i_update_ros_base_time_on_ros_msg: true
+      i_publish_topic: false
     right:
-      i_publish_topic: true
-      i_fps: 10.0
-      i_update_ros_base_time_on_ros_msg: true
+      i_publish_topic: false
     imu:
       i_update_ros_base_time_on_ros_msg: true
