@@ -3,24 +3,37 @@
 <package format="3">
   <name>tauv_vision</name>
   <version>0.0.0</version>
-  <description>Vision Stack for Tartan AUV</description>
+  <description>Vision Stack for Tartan AUV (C++/CUDA and Python nodes)</description>
   <maintainer email="nfrazier@andrew.cmu.edu">Nicolas Frazier</maintainer>
   <license>MIT</license>
 
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <!-- C++ nodes -->
+  <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
+  <depend>message_filters</depend>
+  <depend>sensor_msgs</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
+
+  <!-- Python nodes -->
+  <exec_depend>rclpy</exec_depend>
   <exec_depend>tauv_msgs</exec_depend>
   <exec_depend>python3-numpy</exec_depend>
   <exec_depend>python3-opencv</exec_depend>
-  <exec_depend>sensor_msgs</exec_depend>
   <exec_depend>geometry_msgs</exec_depend>
-  <exec_depend>tf2_ros</exec_depend>
-  <exec_depend>message_filters</exec_depend>
   <exec_depend>image_transport</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+
+  <test_depend>ament_cmake_gtest</test_depend>
+
+  <!-- Launch files -->
   <exec_depend>foxglove_bridge</exec_depend>
   <exec_depend>rtabmap_slam</exec_depend>
 
-  <depend>cv_bridge</depend>
-
   <export>
-    <build_type>ament_python</build_type>
+    <build_type>ament_cmake</build_type>
   </export>
 </package>
